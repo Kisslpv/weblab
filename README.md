@@ -1,2 +1,2 @@
-# kisslpv-weblab
+# weblab
 Сайт лекций
